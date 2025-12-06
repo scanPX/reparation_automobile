@@ -1,3 +1,10 @@
+## Screenshots
+
+![Homepage](public/images/screenshot-home.png)
+
+## License
+MIT — see the `LICENSE` file.
+
 # Reparation Automobile
 
 A modern Laravel application for managing an automobile repair shop: clients, technicians, vehicles, services, repairs, appointments and customer reviews. Built with Laravel 9, Livewire and Bootstrap — uses MySQL (XAMPP) for persistence.
@@ -111,13 +118,7 @@ php artisan optimize:clear
 - Laravel version
 - License (MIT)
 
-## Screenshots
-Add screenshots of the UI here (screenshots/ folder). Example:
 
-![Homepage](public/images/screenshot-home.png)
-
-## License
-MIT — see the `LICENSE` file.
 
 ---
 
